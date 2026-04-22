@@ -1,0 +1,6 @@
+call_test.py
+.env
+data/knowledge.db
+.venv/
+__pycache__/
+.idea/

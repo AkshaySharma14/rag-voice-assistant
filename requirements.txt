@@ -1,0 +1,6 @@
+flask
+twilio
+faiss-cpu
+sentence-transformers
+numpy
+requests
